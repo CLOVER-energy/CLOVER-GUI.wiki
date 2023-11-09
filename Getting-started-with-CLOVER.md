@@ -6,8 +6,7 @@ The getting-started guide will run you through the process of running a SSS of a
 
 Launching the CLOVER application generates a splash screen with a progress bar, shown in Figure 3.1. This GUI is built on [tkinter](https://docs.python.org/3/library/tkinter.html), an open-source Python package for developing graphical user interfaces [available on GitHub](https://github.com/python/cpython/tree/3.12/Lib/tkinter). Whilst the GUI application is loaded into the tkinter environment, the splash screen displays, along with the progress of the loading.
 
-![image](https://github.com/CLOVER-energy/CLOVER-GUI/assets/8342509/8e59c01d-3f2d-4bb6-942a-6dba5afbd821)
-
+![image](https://github.com/CLOVER-energy/CLOVER-GUI/assets/8342509/4d79d140-afe8-4b21-b24c-d21bf5c35dd1)
 **Figure 3.1.** Splash screen displayed when loading the CLOVER graphical user interface (GUI). The progress bar runs through whilst the various screens within the GUI are loaded, finishing and closing once the application is fully loaded.
 
 ### Troubleshooting
