@@ -8,7 +8,7 @@ If you already have anaconda installed, you can use this to install the GUI. If 
 
 [Anaconda](https://www.anaconda.com/) is a Python-environment manager. What this means, in practice, is that it provides an easy way to install the necessary bits and add-ons for Python so that you can run the CLOVER GUI without needing to bother with installing multiple programs or packages on your system. The download page for Anaconda is shown in Figure 2.1.
 
-
+![image](https://github.com/CLOVER-energy/CLOVER-GUI/assets/8342509/0345b33e-de4d-4959-8d1e-0b4ece736ed2)
 **Figure 2.1.** The download page for the Anaconda Python environment manager. From here, you can select the download link for your operating system.
 
 Once you've downloaded and installed Anaconda, depending on your system, you need to install the `clover-gui` package. First, you'll need to create an environment running Python 3.10 or later. The Anaconda pages provide a good [user guide](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/) for how to create and manage the various Python environments that you have on your system. The GUI will have come with an environment called `base`, but you'll want to create one which uses Python 3.10 or later. In the [Creating a new environment](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#creating-a-new-environment) step, you'll want to make sure that the Python box is checked and that the version in the dropdown menu is 3.10 or later.
@@ -31,7 +31,7 @@ Running this code will cause a large amount of output to be displayed. If prompt
 
 Navigating to the [download page](https://www.python.org/downloads/) for Python reveals a long list of options. For now, you simply need to ensure that you have Python 3.10 or later installed. In Figure 2.2, you can see that the default version for downloading Python (the newest version available) is Python 3.12. This will be fine for our purposes, though, if you are experienced with handling multiple Python versions, you can choose to use Python 3.10.
 
-
+![image](https://github.com/CLOVER-energy/CLOVER-GUI/assets/8342509/2126cea1-cb5c-40c6-b500-f82419135c20)
 **Figure 2.2.** The Python download page with the various download options. Depending on your computer/s operating system, you should select the download that is most appropriate for you use-case. The [CLOVER-GUI package](https://pypi.org/project/CLOVER-GUI/) requires [Python 3.10](https://www.python.org/downloads/release/python-3100/) or newer. Pictured, Python 3.12.0 is the default download as this is the newest release of Python available. Image captured October 20th, 2023.
 
 Once you've installed Python 3.10, you'll need to run Python. Either launch command prompt (on Windows), Terminal (on Linux or Mac OSX) to generate a CLI. From here, you can run the command as above:
